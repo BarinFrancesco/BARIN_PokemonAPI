@@ -7,7 +7,7 @@ import java.sql.Statement;
 
 public class DBManager {
 
-    private static final String URL = "jdbc:sqlite:pokedex.db";
+    private static String URL = "jdbc:sqlite:pokedex.db";
     private static DBManager Database;
 
     private DBManager() {
